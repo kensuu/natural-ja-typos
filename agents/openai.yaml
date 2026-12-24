@@ -1,4 +1,4 @@
 interface:
   display_name: "自然な誤字脱字"
-  short_description: "日本語の原稿の文体を保ち、入力ミスや推敲漏れを少しだけ加えます"
-  default_prompt: "$natural-ja-typos で次の原稿に入力ミスや推敲漏れを少しだけ加えてください。"
+  short_description: "日本語の原稿の文体を保ち、入力ミス、誤変換、推敲漏れ、誤用を少しだけ加えます"
+  default_prompt: "$natural-ja-typos で次の原稿に入力ミス、誤変換、推敲漏れ、誤用を少しだけ加えてください。"
