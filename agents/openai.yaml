@@ -1,4 +1,4 @@
 interface:
   display_name: "自然な誤字脱字"
-  short_description: "日本語ブログの筆者の癖を生かし、打ち損じや語り口の揺れを加えます"
-  default_prompt: "$natural-ja-typos で次の原稿に自然な誤字脱字と軽い語り口の揺れを入れてください。"
+  short_description: "日本語の原稿の文体を保ち、入力ミスや推敲漏れを少しだけ加えます"
+  default_prompt: "$natural-ja-typos で次の原稿に入力ミスや推敲漏れを少しだけ加えてください。"
